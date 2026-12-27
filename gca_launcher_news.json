@@ -2,7 +2,7 @@
   "news": [
     {
       "id": "news_01",
-      "title": "GCA Launcher 3.0 Preview Tour",
+      "title": "GCA Launcher 3.0 Apha Preview",
       "summary": "Explore a modernized single screen launcher by GocalSD.",
       "content": "We are thrilled to announce GCA Launcher 3.0 Open Beta! I will officially launch v3 in 2027 with a subscription model to pro features. If you havn't been keeping an eye on my social feed, get caught up on whats new in GCA with this tour I provided on Youtube.",
       "date": "2026-11-03",
@@ -11,23 +11,13 @@
       "targetUrl": "https://youtu.be/-VUeqFChpD4?si=vEYRKaGDsE_htwuV"
     },
     {
-      "id": "news_02",
-      "title": "GCA v3 Test Video",
-      "summary": "View a test session of v3",
-      "content": "This was one of my first visual test videos coming out to the public for GCA v3. We show off some of the homescreen interactions and Groups 2.0",
-      "date": "2026-11-03",
+      "id": "news_08",
+      "title": "The Next Focus",
+      "summary": "The foundation to GCA Launcher V3 is practically complete and the vision is clear..",
+      "content": "The foundation to GCA Launcher V3 is practically complete and the plan is to officially launch GCA Launcher v3 withen the next 3 months. The focus was and always had been to create a unique and powerful single screen launcher but I've expanded the focus to smaller screens, tablets, foldables and multi screen setups for virtual machines and pc installations with a powerful dynamic interface using compose. You can get a preview of what's to come in this preview.",
+      "date": "2026-12-26",
       "imageUrl": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?q=80&w=1000&auto=format&fit=crop",
-      "targetUrl": "https://youtu.be/ojWZO6EAXDY?si=UpxL1omDSxWl7ywC"
-    },
-    {
-      "id": "news_06",
-      "title": "2027 Closing In",
-      "summary": "We launch in several months",
-      "content": "We are still expected to launch in 2027 but I will let the Beta pan out into 2027 for alittle while to ensure we have a healthy user base before we officially launch and with a goal to get us to a 4.0 rating. We will also ensure translations are in, the launcher infrastructure is complete for v3 and your having fun and a great experience!",
-      "date": "2026-11-17",
-      "imageUrl" :"",
-      "category" : "3",
-      "targetUrl": ""
+      "targetUrl": "The foundation to GCA Launcher V3 is practically complete and the plan is to officially launch GCA Launcher v3 in the next 3 months. The focus was and always had been to create a unique and powerful single screen launcher but I've expanded the focus to smaller screens, tablets, foldables and multi screen setups for virtual machines and pc installations with a powerful dynamic interface using compose. You can get a preview of what's to come in this preview."
     },
     {
       "id": "news_04",
