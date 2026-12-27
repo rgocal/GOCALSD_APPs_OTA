@@ -20,11 +20,11 @@
       "targetUrl": "The foundation to GCA Launcher V3 is practically complete and the plan is to officially launch GCA Launcher v3 in the next 3 months. The focus was and always had been to create a unique and powerful single screen launcher but I've expanded the focus to smaller screens, tablets, foldables and multi screen setups for virtual machines and pc installations with a powerful dynamic interface using compose. You can get a preview of what's to come in this preview."
     },
     {
-      "id": "news_04",
-      "title": "XDA Forums Discussion",
-      "summary": "The forums are back up and running again",
-      "content": "Use the forums as a place for discussion, development request and just honest feedback. The future is being developed for all of us. Let's make android fun again!",
-      "date": "2026-11-07",
+      "id": "news_09",
+      "title": "Founder Subscription Changes",
+      "summary": "How you can access founder subscriptions will be changing, listen up!",
+      "content": "During the open beta, I have provided an opportunity for loyal users to grab a chance at a heavily discounted subscription to Gca Launcher which goes into effect soon, locking out all the advanced settings to free users. Users will then decide if they want to choose a license or select a subscription model to follow. After a complete 6 month cycle of monthly subscriptions, a user will unlock the ability to access the founder subscription model once again. Any user who has purchased the founder subscription model may unlock it for a friend following a process that is yet to be determined. A similar process is currently used in my Aisle Up app. In our next update, users will begin to see a badge appear next to what will be determined as premium services. They will remain free until V3 officially launches in 2027. I have attempted to revive the xda forums thread to discuss the future of GCA Launcher and new development for community members of Xda. I will also be adding a new page to GocalSD homesite as a place to host a manual like interface helping users discover the potential of GCA Launcher.",
+      "date": "2026-12-27",
       "imageUrl" :"",
       "category" : "3",
       "targetUrl": "https://xdaforums.com/t/app-9-0-open-beta-gca-launcher-v3.4071845/"
